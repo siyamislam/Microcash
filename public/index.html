@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eid Luxe | 3D Fashion Collection</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div id="three-canvas"></div>
+      <nav class="topbar">
+        <h1>Eid Luxe</h1>
+        <button id="cart-btn">Cart (<span id="cart-count">0</span>)</button>
+      </nav>
+      <div class="hero-text">
+        <p class="badge">Eid 2026 Exclusive</p>
+        <h2>Celebrate in Style with a 3D Fashion Experience</h2>
+        <p>Shop our curated Eid collection for women, men, and kids.</p>
+        <a href="#catalog" class="cta">Explore Collection</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="catalog" class="catalog-section">
+        <h3>Featured Eid Collection</h3>
+        <div id="product-grid" class="product-grid"></div>
+      </section>
+
+      <section id="checkout" class="checkout hidden">
+        <h3>Your Cart</h3>
+        <div id="cart-items"></div>
+        <p id="cart-total"></p>
+        <button id="checkout-btn">Checkout Now</button>
+      </section>
+
+      <section id="message" class="message"></section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
